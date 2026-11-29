@@ -50,9 +50,10 @@
       "مفتاح وصية سر عائلة مدفون",
       "لعبة موبايل تراقب حياتك اليومية مخيفة",
       "مفتاح وصية عتيقة يكشف سر عائلة",
-      "تحقيق شبكة تجسس رقمية قديمة"
+      "تحقيق شبكة تجسس رقمية قديمة",
+      "إيصال بنكي يكشف حياة مزدوجة سرية"
     ],
-    "last_pillar_id": "eg_thr_night_shift",
+    "last_pillar_id": "eg_thr_double_life",
     "title_pillar_map": {
       "الظل المجهول في نص الليل | قصة واقعية كاملة": "eg_thr_night_shift",
       "الرسالة ظهرت الساعة 3 الفجر تكشف إن شخص بيراقبك ": "eg_thr_night_signal",
@@ -95,23 +96,11 @@
       "المفتاح الأزرق يفضح سر عائلة مدمرة | قصة واقعية ": "eg_thr_contract_inheritance",
       "كيف لعبة موبايل سرية سيطرت على حياتي اليومية؟! |": "eg_thr_night_shift",
       "⚡️ خريطة سريّة في قصر مهجور تكشف سر عائلة قديم |": "eg_thr_contract_inheritance",
-      "ما وجد المحقق في لقطات المراقبة؟ شبكة تجسس رقمية": "eg_thr_night_shift"
+      "ما وجد المحقق في لقطات المراقبة؟ شبكة تجسس رقمية": "eg_thr_night_shift",
+      "إيصال بنكي يفضح حياة مزدوجة صديقي المقرب | قصة و": "eg_thr_double_life"
     },
     "last_movie_published_at": "2026-11-28T22:52:39.368731+00:00",
     "queued_reels": [
-      {
-        "channel_id": "ch1_eg_thriller",
-        "channel_name": "دفتر راوي",
-        "video_type": "short_3",
-        "video_url": "https://cdn.jsdelivr.net/gh/yousefmo2500m-prog/media-empire-autopilot@media-cdn/cdn/latest/ch1_eg_thriller_short_3.mp4",
-        "facebook_caption": "⚠️ دفتر راوي | #دفتر_راوي #Shorts\n\nبرأيك لو كنت في الموقف ده.. كنت هتتصرف إزاي؟ اكتب لنا في الكومنتات 👇\n\n#ريلز #شورتس #دفتر_راوي",
-        "youtube_title": "دفتر راوي | #دفتر_راوي #Shorts",
-        "youtube_description": "دفتر راوي | #دفتر_راوي #Shorts\n\nبرأيك لو كنت في الموقف ده.. كنت هتتصرف إزاي؟ اكتب لنا في الكومنتات 👇\n\n#Shorts #ريلز",
-        "first_comment": "برأيك لو كنت في الموقف ده.. كنت هتتصرف إزاي؟ اكتب لنا في الكومنتات 👇",
-        "is_scheduled": true,
-        "publish_time_iso": "2026-11-23T23:05:36.489550+00:00",
-        "publish_time_unix": 1795475136
-      },
       {
         "channel_id": "ch1_eg_thriller",
         "channel_name": "دفتر راوي",
