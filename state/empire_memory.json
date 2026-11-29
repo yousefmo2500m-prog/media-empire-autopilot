@@ -200,9 +200,10 @@
       "Swapped Gym Bag Uncovers Murderous Treasure Hunt",
       "Lost Hiker's Cryptic Trail Survival Test",
       "Doorbell Snapshot Reveals Neighbor's Secret Identity",
-      "Security Guard Discovers Hidden Delivery Cipher"
+      "Security Guard Discovers Hidden Delivery Cipher",
+      "Lost Hiker's Ice Cave Survival Nightmare"
     ],
-    "last_pillar_id": "en_thr_night_shift",
+    "last_pillar_id": "en_thr_extreme_survival",
     "title_pillar_map": {
       "The $4,200 Monthly Electric Bill Mystery | True ": "en_thr_hidden_sublet",
       "The Night Shift Guard Who Found the Hidden Floor": "en_thr_night_shift",
@@ -226,7 +227,8 @@
       "Swapped Gym Bag Led to Murder & $2M Treasure | T": "en_thr_wrong_item_trail",
       "Alone in the Woods: How a Hiker Outsmarted a Dea": "en_thr_extreme_survival",
       "The Doorbell Photo That Exposed a Double Life | ": "en_thr_doorbell_neighbor",
-      "Hidden Delivery Cipher Triggers 2025 Disappearan": "en_thr_night_shift"
+      "Hidden Delivery Cipher Triggers 2025 Disappearan": "en_thr_night_shift",
+      "Trapped in a Snowbound Cabin: The 48‑Hour Fight ": "en_thr_extreme_survival"
     },
     "last_movie_published_at": "2026-11-27T01:27:30.776517+00:00"
   },
