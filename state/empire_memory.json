@@ -51,9 +51,10 @@
       "لعبة موبايل تراقب حياتك اليومية مخيفة",
       "مفتاح وصية عتيقة يكشف سر عائلة",
       "تحقيق شبكة تجسس رقمية قديمة",
-      "إيصال بنكي يكشف حياة مزدوجة سرية"
+      "إيصال بنكي يكشف حياة مزدوجة سرية",
+      "سر باب سري بفاتورة كهرباء القاهرة"
     ],
-    "last_pillar_id": "eg_thr_double_life",
+    "last_pillar_id": "eg_thr_apartment_secret",
     "title_pillar_map": {
       "الظل المجهول في نص الليل | قصة واقعية كاملة": "eg_thr_night_shift",
       "الرسالة ظهرت الساعة 3 الفجر تكشف إن شخص بيراقبك ": "eg_thr_night_signal",
@@ -97,24 +98,11 @@
       "كيف لعبة موبايل سرية سيطرت على حياتي اليومية؟! |": "eg_thr_night_shift",
       "⚡️ خريطة سريّة في قصر مهجور تكشف سر عائلة قديم |": "eg_thr_contract_inheritance",
       "ما وجد المحقق في لقطات المراقبة؟ شبكة تجسس رقمية": "eg_thr_night_shift",
-      "إيصال بنكي يفضح حياة مزدوجة صديقي المقرب | قصة و": "eg_thr_double_life"
+      "إيصال بنكي يفضح حياة مزدوجة صديقي المقرب | قصة و": "eg_thr_double_life",
+      "⚠️ كشف باب سري في عمارة القاهرة يغير حياة السكان": "eg_thr_apartment_secret"
     },
     "last_movie_published_at": "2026-11-28T22:52:39.368731+00:00",
-    "queued_reels": [
-      {
-        "channel_id": "ch1_eg_thriller",
-        "channel_name": "دفتر راوي",
-        "video_type": "short_4",
-        "video_url": "https://cdn.jsdelivr.net/gh/yousefmo2500m-prog/media-empire-autopilot@media-cdn/cdn/latest/ch1_eg_thriller_short_4.mp4",
-        "facebook_caption": "⚠️ دفتر راوي | #دفتر_راوي #Shorts\n\nبرأيك لو كنت في الموقف ده.. كنت هتتصرف إزاي؟ اكتب لنا في الكومنتات 👇\n\n#ريلز #شورتس #دفتر_راوي",
-        "youtube_title": "دفتر راوي | #دفتر_راوي #Shorts",
-        "youtube_description": "دفتر راوي | #دفتر_راوي #Shorts\n\nبرأيك لو كنت في الموقف ده.. كنت هتتصرف إزاي؟ اكتب لنا في الكومنتات 👇\n\n#Shorts #ريلز",
-        "first_comment": "برأيك لو كنت في الموقف ده.. كنت هتتصرف إزاي؟ اكتب لنا في الكومنتات 👇",
-        "is_scheduled": true,
-        "publish_time_iso": "2026-11-24T23:05:36.489550+00:00",
-        "publish_time_unix": 1795561536
-      }
-    ]
+    "queued_reels": []
   },
   "ch2_eg_mystery": {
     "used_topics": [
