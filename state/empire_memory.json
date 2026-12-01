@@ -183,9 +183,10 @@
       "Doorbell Snapshot Reveals Neighbor's Secret Identity",
       "Security Guard Discovers Hidden Delivery Cipher",
       "Lost Hiker's Ice Cave Survival Nightmare",
-      "Night Shift Security Vault Mystery Twist"
+      "Night Shift Security Vault Mystery Twist",
+      "Swapped locker key unveils master puzzle"
     ],
-    "last_pillar_id": "en_thr_night_shift",
+    "last_pillar_id": "en_thr_wrong_item_trail",
     "title_pillar_map": {
       "The $4,200 Monthly Electric Bill Mystery | True ": "en_thr_hidden_sublet",
       "The Night Shift Guard Who Found the Hidden Floor": "en_thr_night_shift",
@@ -211,7 +212,8 @@
       "The Doorbell Photo That Exposed a Double Life | ": "en_thr_doorbell_neighbor",
       "Hidden Delivery Cipher Triggers 2025 Disappearan": "en_thr_night_shift",
       "Trapped in a Snowbound Cabin: The 48‑Hour Fight ": "en_thr_extreme_survival",
-      "Hidden Mall Subway: Murder Diary & $10M Heist Bl": "en_thr_night_shift"
+      "Hidden Mall Subway: Murder Diary & $10M Heist Bl": "en_thr_night_shift",
+      "The Swapped Locker Key That Unlocked a Mastermin": "en_thr_wrong_item_trail"
     },
     "last_movie_published_at": "2026-11-30T01:56:23.445757+00:00"
   },
