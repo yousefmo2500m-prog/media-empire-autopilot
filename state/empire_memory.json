@@ -244,9 +244,10 @@
       "Staged murder points to innocent neighbor",
       "The Lost Amber Chamber of Sumer",
       "Analog Heist Locked Vault Mystery",
-      "Impossible Alibi Physical Contradiction LockedRoom Puzzle"
+      "Impossible Alibi Physical Contradiction LockedRoom Puzzle",
+      "Arctic Research Station Locked Room Murder"
     ],
-    "last_pillar_id": "en_mys_staged_reversal",
+    "last_pillar_id": "en_mys_locked_room",
     "title_pillar_map": {
       "The Blank Page In The Sealed Vault | Locked-Room": "en_mys_logical_sting",
       "The Typewritten Note Named The Killer Until A Fl": "en_mys_staged_reversal",
@@ -265,7 +266,8 @@
       "The Neighbor's Murder Frame: How a Perfect Alibi": "en_mys_staged_reversal",
       "The Lost Amber Chamber of Sumer: AI Decodes the ": "en_mys_historical_enigma",
       "Analog Heist Locked Vault Mystery | Locked-Room ": "en_mys_locked_room",
-      "Deadly Dinner Party Alibi Cracked by One Impossi": "en_mys_staged_reversal"
+      "Deadly Dinner Party Alibi Cracked by One Impossi": "en_mys_staged_reversal",
+      "Arctic Research Station Murder: Locked-Room Puzz": "en_mys_locked_room"
     },
     "last_movie_published_at": "2026-11-30T04:02:44.346092+00:00"
   }
