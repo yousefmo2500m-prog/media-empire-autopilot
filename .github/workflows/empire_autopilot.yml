@@ -67,6 +67,7 @@ jobs:
 
       - name: Produce 16-min Movie + Universal Covers + 4 Shorts & Lock/Publish via Zernio
         env:
+          MASTER_ENV_BUNDLE: ${{ secrets.MASTER_ENV_BUNDLE }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_API_KEY_1: ${{ secrets.GROQ_API_KEY_1 }}
           GROQ_API_KEY_2: ${{ secrets.GROQ_API_KEY_2 }}
