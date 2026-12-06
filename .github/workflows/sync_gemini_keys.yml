@@ -1,5 +1,8 @@
 name: Sync Gemini Keys
 on:
+  push:
+    paths:
+      - '.github/workflows/sync_gemini_keys.yml'
   workflow_dispatch:
 
 jobs:
